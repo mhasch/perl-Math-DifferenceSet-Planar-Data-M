@@ -4,7 +4,7 @@ use 5.010000;
 use strict;
 use warnings;
 
-our $VERSION = '1.003';
+our $VERSION = '1.004';
 
 1;
 __END__
@@ -23,8 +23,8 @@ With this module installed, Math::DifferenceSet::Planar will have access
 to an additional database of sample difference sets, C<pds_1961.db>.
 It extends the default collection of samples up to order 16384 (2 ** 14).
 
-All sample sets come with standard and lex references and rotator spaces.
-Currently, 716 small sets also have gap references.
+All sample sets come with standard, lex, and gap references and rotator
+spaces.
 
 =head1 SEE ALSO
 
@@ -41,7 +41,7 @@ The base module comes with 604 difference sets up to order 4096.
 
 =item L<Math::DifferenceSet::Planar::Data::XL>
 
-12400 sets up to order 131449 and some sets with millions of elements.
+12400 sets up to order 131449 and some larger sets up to order 2 ** 24.
 
 =back
 

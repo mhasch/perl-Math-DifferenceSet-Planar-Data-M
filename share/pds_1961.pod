@@ -6,19 +6,20 @@ pds_1961.db - size M database with planar difference set samples
 
 =head1 VERSION
 
-This is version 3.1 of the database, created on Apr 27, 2025.
+This is version 3.2 of the database, created on November 11, 2026.
 
 =head1 DESCRIPTION
 
 This file is a larger alternative to the default database distributed
 with the Perl 5 module Math::DifferenceSet::Planar.
 
-It contains 1961 cyclic planar difference set planes with orders
-ranging from 2 to 16384.  For all planes, std reference sets are included.
-For all planes, lex reference sets are included,
-too.  For planes with orders up to 4999, gap reference sets are
-included, too.  The database also contains planar difference set space
-data for the same range of orders as its planes.
+It contains 1961 cyclic planar difference set planes
+with orders ranging from 2 to 16384.
+For all planes, std reference sets are included.
+For all planes, lex reference sets are included, too.
+For all planes, gap reference sets are included, too.
+The database also contains planar difference set space data
+for the same range of orders as its planes.
 
 =head1 FILE FORMAT
 
@@ -79,6 +80,7 @@ depths packed in C<'w*'> format.
 For both difference set data tables, the database_version table contains
 schema version information to facilitate quick compatibility checks.
 A schema version of x.y is represented as major = x and minor = y.
+The schema version of each of the tables is 3.0.
 
 =head1 PROVIDER
 
@@ -86,7 +88,7 @@ Martin Becker, E<lt>becker-cpan-mp I<at> cozap.comE<gt>
 
 =head1 COPYRIGHT AND LICENSE
 
-Copyright (c) 2019-2025 by Martin Becker, Blaubeuren.
+Copyright (c) 2019-2026 by Martin Becker, Neuental.
 
 This library is free software; you can distribute it and/or modify it
 under the terms of the Artistic License 2.0 (see the LICENSE file).
