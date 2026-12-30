@@ -1,5 +1,8 @@
 Revision history for Perl extension Math::DifferenceSet::Planar::Data::M
 
+1.004   2026-12-30
+        completion of gap references, repository relocation
+
 1.003   2025-07-18
         slight expansion in sync with Math-DifferenceSet-Planar-1.003
 

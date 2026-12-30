@@ -5,14 +5,14 @@ Thank you for your interest in contributing to this Perl 5
 library.  Currently, it is in active development and maintained
 by its original author.  Bug reports (with or without patch),
 suggestions, feature requests, and comments are welcome.  You may
-submit them through this distribution's bug tracker on github:
-https://github.com/mhasch/perl-Math-DifferenceSet-Planar-Data-M/issues
+submit them through this distribution's bug tracker on Codeberg:
+https://codeberg.org/mhasch/perl-Math-DifferenceSet-Planar-Data-M/issues
 
 You can also reach the author by e-mail:
 Martin Becker, <becker-cpan-mp (at) cozap.com>
 
-The code for this distribution is hosted at GitHub.  The repository is:
-https://github.com/mhasch/perl-Math-DifferenceSet-Planar-Data-M
+The code for this distribution is hosted at Codeberg.  The repository is:
+https://codeberg.org/mhasch/perl-Math-DifferenceSet-Planar-Data-M
 
 If your contribution is accepted, you will be mentioned by name under
 ACKNOWLEDGEMENTS in the documentation.  Please indicate if you prefer
@@ -50,7 +50,7 @@ Information for Developers
 
 For more information on development guidelines, the development platform,
 topics of interest, and the current roadmap, please consult the
-documentation of the base library, which can be found on CPAN and GitHub.
+documentation of the base library, which can be found on CPAN and Codeberg.
 
 Author's Note
 -------------
@@ -58,4 +58,4 @@ Author's Note
 Thanks again for your interest.
 I am looking forward to your report or e-mail.
 
-Martin Becker, December 30, 2022.
+Martin Becker, December 30, 2026.
